@@ -5,7 +5,6 @@ import android.net.Uri;
 public final class MainEvent {
     public enum Type {
         EXPORT_PICKER,
-        IMPORT_PICKER,
         CONFIRM_IMPORT,
         CONFIRM_CLEAR,
         MESSAGE

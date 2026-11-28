@@ -35,18 +35,10 @@ public class MainViewModel extends ViewModel {
     public void exportExcelClick() {
         emit(MainEvent.Type.EXPORT_PICKER, null);
     }
-    public void importExcelClick() {
-        emit(MainEvent.Type.IMPORT_PICKER, null);
-    }
     public void clearDataClick() {
         emit(MainEvent.Type.CONFIRM_CLEAR, null);
     }
 
-
-
-    public void onImportFileSelected(Uri uri) {
-        if (uri != null) emit(MainEvent.Type.CONFIRM_IMPORT, uri);
-    }
 
 
 

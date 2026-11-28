@@ -33,8 +33,6 @@ public class MainActivity extends AppCompatActivity {
 
     private final ActivityResultLauncher<String> exportExcelLauncher = registerForActivityResult(
             new ActivityResultContracts.CreateDocument(ExcelRepository.MIME_TYPE), uri -> viewModel.exportExcel(uri));
-    private final ActivityResultLauncher<String[]> importExcelLauncher = registerForActivityResult(
-            new ActivityResultContracts.OpenDocument(), uri -> viewModel.onImportFileSelected(uri));
 
 
 
@@ -111,7 +109,6 @@ public class MainActivity extends AppCompatActivity {
         moreMenu.inflate(R.menu.more_menu);
         moreMenu.setOnMenuItemClickListener(item -> {
             if (item.getItemId() == R.id.export_excel) viewModel.exportExcelClick();
-            else if (item.getItemId() == R.id.import_excel) viewModel.importExcelClick();
             else if (item.getItemId() == R.id.clear_data) viewModel.clearDataClick();
             else return false;
             return true;
@@ -138,9 +135,6 @@ public class MainActivity extends AppCompatActivity {
             switch (effect.type) {
                 case EXPORT_PICKER:
                     exportExcelLauncher.launch("Transactions.xlsx");
-                    break;
-                case IMPORT_PICKER:
-                    importExcelLauncher.launch(new String[] {ExcelRepository.MIME_TYPE});
                     break;
                 case CONFIRM_IMPORT:
                     new MaterialAlertDialogBuilder(this).setMessage(R.string.confirm_import_excel)
