@@ -68,5 +68,7 @@ dependencies {
     implementation(libs.lifecycle.livedata)
     implementation(libs.lifecycle.viewmodel.savedstate)
     implementation(libs.recyclerview)
+
+    //Thư viện biểu đồ tròn
     implementation(libs.mpandroidchart)
 }
