@@ -58,18 +58,6 @@ public class ExcelRepository {
 
 
 
-
-
-
-    public void clearData(Callback callback) {
-        executor.execute(() -> {
-            try { complete(callback, true, transactionDao.deleteAllTransactions()); }
-            catch (RuntimeException exception) { complete(callback, false, 0); }
-        });
-    }
-
-
-
     private void complete(Callback callback, boolean success, int count) {
         mainHandler.post(() -> callback.onComplete(success, count));
     }

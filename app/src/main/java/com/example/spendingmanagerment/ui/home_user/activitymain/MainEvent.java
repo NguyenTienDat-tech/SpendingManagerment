@@ -4,7 +4,6 @@ package com.example.spendingmanagerment.ui.home_user.activitymain;
 public final class MainEvent {
     public enum Type {
         EXPORT_PICKER,
-        CONFIRM_CLEAR,
         MESSAGE
     }
 

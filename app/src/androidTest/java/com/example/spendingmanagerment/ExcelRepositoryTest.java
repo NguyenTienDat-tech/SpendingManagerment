@@ -47,14 +47,11 @@ public class ExcelRepositoryTest {
         if (file.exists()) assertTrue(file.delete());
     }
 
-    @Test public void exportsAndClearsThroughContentResolver() throws Exception {
+    @Test public void exportsThroughContentResolver() throws Exception {
         dao.insertTransaction(new TransactionEntity(0, 250000, 1792717200000L,
                 "EXPENSE", "rent", "cash", "Thú cưng & <test>"));
         assertEquals(1, await(callback -> repository.exportExcel(Uri.fromFile(file), callback), true));
-        assertEquals(1, await(repository::clearData, true));
-        assertTrue(dao.listAllTransactions().isEmpty());
     }
-
 
     private interface Operation { void run(ExcelRepository.Callback callback); }
 

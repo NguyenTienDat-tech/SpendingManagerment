@@ -17,12 +17,8 @@
     <string name="app_statistics">Statistics</string>
     <string name="app_more">More</string>
     <string name="app_export_excel">Export Excel</string>
-    <string name="app_clear_data">Clear data</string>
-    <string name="confirm_clear_data">Delete all transactions? This action cannot be undone.</string>
     <string name="excel_export_success">Exported %1$d transactions.</string>
-    <string name="clear_data_success">Deleted %1$d transactions.</string>
     <string name="excel_export_error">Unable to export Excel. Please try another location.</string>
-    <string name="clear_data_error">Unable to delete transactions. Please try again.</string>
 
     <string name="app_daily">Daily</string>
     <string name="app_monthly">Monthly</string>

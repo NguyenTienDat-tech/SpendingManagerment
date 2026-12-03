@@ -35,10 +35,6 @@ public class MainViewModel extends ViewModel {
     public void exportExcelClick() {
         emit(MainEvent.Type.EXPORT_PICKER);
     }
-    public void clearDataClick() {
-        emit(MainEvent.Type.CONFIRM_CLEAR);
-    }
-
 
 
 
@@ -49,14 +45,6 @@ public class MainViewModel extends ViewModel {
 
         state.setValue(new MainState(true));
         repository.exportExcel(uri, (success, count) -> complete(success, count, R.string.excel_export_success, R.string.excel_export_error));
-    }
-    public void clearData() {
-        if (isBusy()) {
-            return;
-        }
-
-        state.setValue(new MainState(true));
-        repository.clearData((success, count) -> complete(success, count, R.string.clear_data_success, R.string.clear_data_error));
     }
 
 

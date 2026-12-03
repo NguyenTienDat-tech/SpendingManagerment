@@ -24,21 +24,10 @@ public class MainActivityTest {
             onView(withId(R.id.statsFragment)).perform(click());
             onView(withId(R.id.more)).perform(click());
             onView(withText(R.string.app_export_excel)).check(matches(isDisplayed()));
-            onView(withText(R.string.app_clear_data)).check(matches(isDisplayed()));
             pressBack();
             onView(withId(R.id.pieChart)).check(matches(isDisplayed()));
             scenario.onActivity(activity -> assertEquals(R.id.statsFragment,
                     ((com.google.android.material.bottomnavigation.BottomNavigationView) activity.findViewById(R.id.bottomNav)).getSelectedItemId()));
-        }
-    }
-
-    @Test public void clearDataRequiresConfirmationAndCanBeCancelled() {
-        try (ActivityScenario<MainActivity> ignored = ActivityScenario.launch(MainActivity.class)) {
-            onView(withId(R.id.more)).perform(click());
-            onView(withText(R.string.app_clear_data)).perform(click());
-            onView(withText(R.string.confirm_clear_data)).check(matches(isDisplayed()));
-            onView(withText(R.string.cancel)).perform(click());
-            onView(withId(R.id.transactionList)).check(matches(isDisplayed()));
         }
     }
 

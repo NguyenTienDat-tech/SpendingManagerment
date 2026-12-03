@@ -19,7 +19,6 @@ import androidx.lifecycle.ViewModelProvider;
 import com.example.spendingmanagerment.R;
 import com.example.spendingmanagerment.data.repository.ExcelRepository;
 import com.example.spendingmanagerment.databinding.ActivityMainBinding;
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import dagger.hilt.android.AndroidEntryPoint;
 
 @AndroidEntryPoint
@@ -109,7 +108,6 @@ public class MainActivity extends AppCompatActivity {
         moreMenu.inflate(R.menu.more_menu);
         moreMenu.setOnMenuItemClickListener(item -> {
             if (item.getItemId() == R.id.export_excel) viewModel.exportExcelClick();
-            else if (item.getItemId() == R.id.clear_data) viewModel.clearDataClick();
             else return false;
             return true;
         });
@@ -135,11 +133,6 @@ public class MainActivity extends AppCompatActivity {
             switch (effect.type) {
                 case EXPORT_PICKER:
                     exportExcelLauncher.launch("Transactions.xlsx");
-                    break;
-                case CONFIRM_CLEAR:
-                    new MaterialAlertDialogBuilder(this).setMessage(R.string.confirm_clear_data)
-                            .setNegativeButton(R.string.cancel, null)
-                            .setPositiveButton(R.string.app_delete, (dialog, which) -> viewModel.clearData()).show();
                     break;
                 case MESSAGE:
                     Toast.makeText(this, getString(effect.messageRes, effect.count), Toast.LENGTH_LONG).show();

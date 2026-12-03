@@ -36,6 +36,4 @@ public interface TransactionDao {
 
 
 
-    @Query("DELETE FROM transactions")
-    int deleteAllTransactions();
 }
