@@ -13,7 +13,6 @@
 - Xem danh sách và tổng thu, tổng chi, chênh lệch thu chi theo **ngày hoặc tháng**.
 - Hiển thị **biểu đồ tròn** thống kê thu nhập hoặc chi tiêu theo danh mục.
 - Xuất toàn bộ giao dịch ra file **Excel (.xlsx)**.
-- Có bản dịch giao diện **Tiếng Việt** và **English**.
 
 ---
 
@@ -34,7 +33,7 @@
 
 ## 📸 Screenshots
 
-Ảnh chụp trực tiếp từ ứng dụng trên máy ảo Android, sử dụng dữ liệu mẫu để minh họa. Một số ảnh được chụp trước khi bỏ tab **Cài đặt**; thanh điều hướng hiện tại gồm **Giao dịch**, **Thống kê** và **Thêm**.
+Ảnh chụp trực tiếp từ ứng dụng trên máy ảo Android, sử dụng dữ liệu mẫu để minh họa.
 
 ### 📋 Danh sách giao dịch
 
@@ -54,13 +53,12 @@
 | :---: | :---: |
 | <img src="images/thong_ke_chi.png" alt="Biểu đồ tỷ lệ chi tiêu theo danh mục trong tháng" width="280"> | <img src="images/thong_ke_thu.png" alt="Biểu đồ tỷ lệ thu nhập theo danh mục trong tháng" width="280"> |
 
+
 ### 📂 Xuất báo cáo Excel
 
-Chọn **Thêm → Xuất Excel** để lưu toàn bộ giao dịch vào file `Transactions.xlsx`.
-
-<p align="center">
-  <img src="images/xuat_excel.png" alt="Hộp thoại chọn nơi lưu file Transactions.xlsx" width="280">
-</p>
+| **Menu dữ liệu** | **Chọn nơi lưu file Excel** |
+| :---: | :---: |
+| <img src="images/menu_du_lieu.png" alt="Menu xuất Excel và xóa dữ liệu" width="280"> | <img src="images/xuat_excel.png" alt="Hộp thoại chọn nơi lưu file Transactions.xlsx" width="280"> |
 
 ---
 
@@ -113,7 +111,8 @@ Trên macOS/Linux, dùng `./gradlew` thay cho `.\gradlew.bat`.
 2. **Thêm giao dịch:** chọn Thu nhập/Chi tiêu, nhập số tiền, ngày, danh mục, tài khoản và ghi chú, sau đó nhấn **Lưu**.
 3. **Sửa hoặc xóa:** nhấn vào giao dịch đã có để chỉnh sửa hoặc xóa sau khi xác nhận.
 4. **Thống kê:** chọn Thu nhập/Chi tiêu và kỳ cần xem để hiển thị biểu đồ theo danh mục.
-5. **Xuất Excel:** chọn **Thêm → Xuất Excel**, sau đó chọn nơi lưu file `Transactions.xlsx`.
+5. **Cài đặt:** thay đổi ngôn ngữ và giao diện sáng/tối.
+6. **Xuất Excel:** chọn **Thêm → Xuất Excel**, sau đó chọn nơi lưu file `Transactions.xlsx`.
 
 Số tiền sử dụng đơn vị **VND**, là số nguyên từ **1 đến 999.999.999.999**. Danh mục và tài khoản là thông tin bắt buộc.
 
@@ -128,14 +127,15 @@ app/src/main/java/com/example/spendingmanagerment/
 │   └── utils/          # Xử lý ngày, tiền tệ, danh mục và tài khoản
 ├── data/
 │   ├── local/          # Room Database, DAO, Entity và xử lý Excel
-│   └── repository/     # Truy cập dữ liệu giao dịch và xuất Excel
+│   └── repository/     # Truy cập dữ liệu và cài đặt
 └── ui/
     ├── application/    # Khởi tạo ứng dụng
     └── home_user/
         ├── activitymain/
         ├── transaction/
         ├── addtransaction/
-        └── stats/
+        ├── stats/
+        └── setting/
 ```
 
 ---
