@@ -136,11 +136,6 @@ public class MainActivity extends AppCompatActivity {
                 case EXPORT_PICKER:
                     exportExcelLauncher.launch("Transactions.xlsx");
                     break;
-                case CONFIRM_IMPORT:
-                    new MaterialAlertDialogBuilder(this).setMessage(R.string.confirm_import_excel)
-                            .setNegativeButton(R.string.cancel, null)
-                            .setPositiveButton(R.string.import_action, (dialog, which) -> viewModel.importExcel(effect.uri)).show();
-                    break;
                 case CONFIRM_CLEAR:
                     new MaterialAlertDialogBuilder(this).setMessage(R.string.confirm_clear_data)
                             .setNegativeButton(R.string.cancel, null)

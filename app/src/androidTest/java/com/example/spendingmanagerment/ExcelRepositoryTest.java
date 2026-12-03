@@ -11,8 +11,6 @@ import com.example.spendingmanagerment.data.local.entity.TransactionEntity;
 import com.example.spendingmanagerment.data.local.excel.TransactionExcel;
 import com.example.spendingmanagerment.data.repository.ExcelRepository;
 import java.io.File;
-import java.io.FileOutputStream;
-import java.nio.charset.StandardCharsets;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -49,29 +47,14 @@ public class ExcelRepositoryTest {
         if (file.exists()) assertTrue(file.delete());
     }
 
-    @Test public void exportsImportsUpsertsAndClearsThroughContentResolver() throws Exception {
-        long id = dao.insertTransaction(new TransactionEntity(0, 250000, 1792717200000L,
+    @Test public void exportsAndClearsThroughContentResolver() throws Exception {
+        dao.insertTransaction(new TransactionEntity(0, 250000, 1792717200000L,
                 "EXPENSE", "rent", "cash", "Thú cưng & <test>"));
         assertEquals(1, await(callback -> repository.exportExcel(Uri.fromFile(file), callback), true));
-        assertEquals(1, dao.deleteAllTransactions());
-        assertEquals(1, await(callback -> repository.importExcel(Uri.fromFile(file), callback), true));
-        assertEquals(id, dao.listAllTransactions().get(0).id);
-        assertEquals("Thú cưng & <test>", dao.listAllTransactions().get(0).note);
-        assertEquals(1, await(callback -> repository.importExcel(Uri.fromFile(file), callback), true));
-        assertEquals(1, dao.listAllTransactions().size());
         assertEquals(1, await(repository::clearData, true));
         assertTrue(dao.listAllTransactions().isEmpty());
     }
 
-    @Test public void invalidWorkbookLeavesExistingTransactionsIntact() throws Exception {
-        dao.insertTransaction(new TransactionEntity(0, 1000, 0, "INCOME", "salary", "cash", "keep"));
-        try (FileOutputStream output = new FileOutputStream(file)) {
-            output.write("invalid workbook".getBytes(StandardCharsets.UTF_8));
-        }
-        await(callback -> repository.importExcel(Uri.fromFile(file), callback), false);
-        assertEquals(1, dao.listAllTransactions().size());
-        assertEquals("keep", dao.listAllTransactions().get(0).note);
-    }
 
     private interface Operation { void run(ExcelRepository.Callback callback); }
 

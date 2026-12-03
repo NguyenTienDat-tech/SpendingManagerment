@@ -33,10 +33,10 @@ public class MainViewModel extends ViewModel {
 
 
     public void exportExcelClick() {
-        emit(MainEvent.Type.EXPORT_PICKER, null);
+        emit(MainEvent.Type.EXPORT_PICKER);
     }
     public void clearDataClick() {
-        emit(MainEvent.Type.CONFIRM_CLEAR, null);
+        emit(MainEvent.Type.CONFIRM_CLEAR);
     }
 
 
@@ -49,14 +49,6 @@ public class MainViewModel extends ViewModel {
 
         state.setValue(new MainState(true));
         repository.exportExcel(uri, (success, count) -> complete(success, count, R.string.excel_export_success, R.string.excel_export_error));
-    }
-    public void importExcel(Uri uri) {
-        if (uri == null || isBusy()) {
-            return;
-        }
-
-        state.setValue(new MainState(true));
-        repository.importExcel(uri, (success, count) -> complete(success, count, R.string.excel_import_success, R.string.excel_import_error));
     }
     public void clearData() {
         if (isBusy()) {
@@ -75,9 +67,9 @@ public class MainViewModel extends ViewModel {
 
 
 
-    private void emit(MainEvent.Type type, Uri uri) {
+    private void emit(MainEvent.Type type) {
         if (!isBusy()) {
-            event.setValue(new UiEvent<>(new MainEvent(type, uri, 0, 0)));
+            event.setValue(new UiEvent<>(new MainEvent(type, 0, 0)));
         }
     }
 
@@ -85,6 +77,6 @@ public class MainViewModel extends ViewModel {
 
     private void complete(boolean success, int count, int successRes, int errorRes) {
         state.setValue(new MainState(false));
-        event.setValue(new UiEvent<>(new MainEvent(MainEvent.Type.MESSAGE, null, success ? successRes : errorRes, count)));
+        event.setValue(new UiEvent<>(new MainEvent(MainEvent.Type.MESSAGE, success ? successRes : errorRes, count)));
     }
 }

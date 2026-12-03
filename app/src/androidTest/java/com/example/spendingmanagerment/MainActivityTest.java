@@ -24,7 +24,6 @@ public class MainActivityTest {
             onView(withId(R.id.statsFragment)).perform(click());
             onView(withId(R.id.more)).perform(click());
             onView(withText(R.string.app_export_excel)).check(matches(isDisplayed()));
-            onView(withText(R.string.app_import_excel)).check(matches(isDisplayed()));
             onView(withText(R.string.app_clear_data)).check(matches(isDisplayed()));
             pressBack();
             onView(withId(R.id.pieChart)).check(matches(isDisplayed()));

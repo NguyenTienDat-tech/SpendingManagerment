@@ -5,7 +5,6 @@ import androidx.room.Dao;
 import androidx.room.Insert;
 import androidx.room.Query;
 import androidx.room.Update;
-import androidx.room.Upsert;
 import com.example.spendingmanagerment.data.local.entity.TransactionEntity;
 import java.util.List;
 
@@ -35,8 +34,6 @@ public interface TransactionDao {
     List<TransactionEntity> listAllTransactions();
 
 
-    @Upsert
-    void upsertTransactions(List<TransactionEntity> transactions);
 
 
     @Query("DELETE FROM transactions")

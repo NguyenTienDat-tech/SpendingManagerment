@@ -9,7 +9,6 @@ import com.example.spendingmanagerment.data.local.entity.TransactionEntity;
 import com.example.spendingmanagerment.data.local.excel.TransactionExcel;
 import dagger.hilt.android.qualifiers.ApplicationContext;
 import java.io.IOException;
-import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
@@ -59,24 +58,6 @@ public class ExcelRepository {
 
 
 
-    public void importExcel(Uri uri, Callback callback) {
-        executor.execute(() -> {
-            boolean success = false;
-            int count = 0;
-            try {
-                List<TransactionEntity> transactions;
-                try (InputStream input = context.getContentResolver().openInputStream(uri)) {
-                    if (input == null) throw new IOException("Unable to open source");
-                    transactions = excel.read(input);
-                }
-                // Read and validate the entire file before Room performs one atomic batch upsert.
-                transactionDao.upsertTransactions(transactions);
-                count = transactions.size();
-                success = true;
-            } catch (IOException | RuntimeException exception) { success = false; }
-            complete(callback, success, success ? count : 0);
-        });
-    }
 
 
 

@@ -17,17 +17,12 @@
     <string name="app_statistics">Thống kê</string>
     <string name="app_more">Thêm</string>
     <string name="app_export_excel">Xuất Excel</string>
-    <string name="app_import_excel">Nhập Excel</string>
     <string name="app_clear_data">Xóa dữ liệu</string>
     <string name="confirm_clear_data">Xóa tất cả giao dịch? Thao tác này không thể hoàn tác.</string>
-    <string name="confirm_import_excel">Nhập giao dịch từ file đã chọn? Giao dịch trùng ID sẽ được cập nhật; các giao dịch khác được giữ lại.</string>
     <string name="excel_export_success">Đã xuất %1$d giao dịch.</string>
-    <string name="excel_import_success">Đã nhập %1$d giao dịch.</string>
     <string name="clear_data_success">Đã xóa %1$d giao dịch.</string>
     <string name="excel_export_error">Không thể xuất Excel. Vui lòng thử vị trí lưu khác.</string>
-    <string name="excel_import_error">Không thể nhập Excel. Hãy dùng file .xlsx có các cột ID, Type, Category, Account, Note, Date, Amount và số tiền VND nguyên hợp lệ.</string>
     <string name="clear_data_error">Không thể xóa giao dịch. Vui lòng thử lại.</string>
-    <string name="import_action">Nhập</string>
 
     <string name="app_daily">Ngày</string>
     <string name="app_monthly">Tháng</string>

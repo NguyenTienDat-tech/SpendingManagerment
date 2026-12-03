@@ -17,17 +17,12 @@
     <string name="app_statistics">Statistics</string>
     <string name="app_more">More</string>
     <string name="app_export_excel">Export Excel</string>
-    <string name="app_import_excel">Import Excel</string>
     <string name="app_clear_data">Clear data</string>
     <string name="confirm_clear_data">Delete all transactions? This action cannot be undone.</string>
-    <string name="confirm_import_excel">Import transactions from the selected file? Matching IDs will be updated; other transactions will be kept.</string>
     <string name="excel_export_success">Exported %1$d transactions.</string>
-    <string name="excel_import_success">Imported %1$d transactions.</string>
     <string name="clear_data_success">Deleted %1$d transactions.</string>
     <string name="excel_export_error">Unable to export Excel. Please try another location.</string>
-    <string name="excel_import_error">Unable to import Excel. Use an .xlsx file with the columns ID, Type, Category, Account, Note, Date, Amount and valid whole VND amounts.</string>
     <string name="clear_data_error">Unable to delete transactions. Please try again.</string>
-    <string name="import_action">Import</string>
 
     <string name="app_daily">Daily</string>
     <string name="app_monthly">Monthly</string>
