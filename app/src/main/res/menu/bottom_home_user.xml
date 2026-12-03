@@ -11,10 +11,6 @@
         android:title="@string/app_statistics"/>
 
     <item
-        android:id="@+id/settingFragment"
-        android:icon="@drawable/ic_user"
-        android:title="@string/app_setting"/>
-    <item
         android:id="@+id/more"
         android:icon="@drawable/ic_more"
         android:title="@string/app_more" />

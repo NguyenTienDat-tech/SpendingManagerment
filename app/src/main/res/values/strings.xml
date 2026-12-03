@@ -10,16 +10,11 @@
     <string name="app_note">Note</string>
     <string name="app_save">Save</string>
     <string name="app_delete">Delete</string>
-    <string name="dark_mode">Dark Mode</string>
-    <string name="dark_mode_desc">Switch between light and dark themes</string>
-    <string name="language">Language</string>
-    <string name="language_desc">Choose the app\'s language</string>
 
     <string name="app_total">Total</string>
 
     <string name="app_transaction">Transaction</string>
     <string name="app_statistics">Statistics</string>
-    <string name="app_setting">Setting</string>
     <string name="app_more">More</string>
     <string name="app_export_excel">Export Excel</string>
     <string name="app_import_excel">Import Excel</string>

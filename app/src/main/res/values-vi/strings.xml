@@ -10,16 +10,11 @@
     <string name="app_save">Lưu</string>
     <string name="app_delete">Xóa</string>
     <string name="app_name">Quản Lý Chi Tiêu</string>
-    <string name="dark_mode">Chế Độ Tối</string>
-    <string name="language">Ngôn Ngữ</string>
-    <string name="dark_mode_desc">Chuyển đổi giữa giao diện sáng và tối</string>
-    <string name="language_desc">Chọn ngôn ngữ cho ứng dụng</string>
 
     <string name="app_total">Tổng</string>
 
     <string name="app_transaction">Giao dịch</string>
     <string name="app_statistics">Thống kê</string>
-    <string name="app_setting">Cài đặt</string>
     <string name="app_more">Thêm</string>
     <string name="app_export_excel">Xuất Excel</string>
     <string name="app_import_excel">Nhập Excel</string>

@@ -43,13 +43,11 @@ public class MainActivityTest {
         }
     }
 
-    @Test public void bottomNavigationOpensAllThreeFragments() {
+    @Test public void bottomNavigationOpensFragments() {
         try (ActivityScenario<MainActivity> ignored = ActivityScenario.launch(MainActivity.class)) {
             onView(withId(R.id.transactionList)).check(matches(isDisplayed()));
             onView(withId(R.id.statsFragment)).perform(click());
             onView(withId(R.id.pieChart)).check(matches(isDisplayed()));
-            onView(withId(R.id.settingFragment)).perform(click());
-            onView(withId(R.id.switch_dark_mode)).check(matches(isDisplayed()));
             onView(withId(R.id.transactionFragment)).perform(click());
             onView(withId(R.id.floatingActionButton)).check(matches(isDisplayed()));
         }
