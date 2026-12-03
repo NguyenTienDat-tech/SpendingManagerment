@@ -13,8 +13,6 @@
 - Xem danh sách và tổng thu, tổng chi, chênh lệch thu chi theo **ngày hoặc tháng**.
 - Hiển thị **biểu đồ tròn** thống kê thu nhập hoặc chi tiêu theo danh mục.
 - Xuất toàn bộ giao dịch ra file **Excel (.xlsx)**.
-- Hỗ trợ giao diện **sáng/tối** và ngôn ngữ **Tiếng Việt/English**.
-- Xóa toàn bộ giao dịch sau khi xác nhận.
 
 ---
 
@@ -24,7 +22,6 @@
 - **MVVM, ViewModel, LiveData** – tổ chức code và quản lý trạng thái giao diện.
 - **SavedStateHandle** – lưu trạng thái bộ lọc và bản nháp giao dịch.
 - **Room Database** – lưu trữ và truy vấn dữ liệu giao dịch cục bộ.
-- **SharedPreferences** – lưu tùy chọn giao diện sáng/tối.
 - **Hilt** – quản lý và cung cấp dependency.
 - **ExecutorService** – xử lý ghi dữ liệu và thao tác file trên luồng nền.
 - **MPAndroidChart** – hiển thị biểu đồ thống kê.
@@ -56,11 +53,6 @@
 | :---: | :---: |
 | <img src="images/thong_ke_chi.png" alt="Biểu đồ tỷ lệ chi tiêu theo danh mục trong tháng" width="280"> | <img src="images/thong_ke_thu.png" alt="Biểu đồ tỷ lệ thu nhập theo danh mục trong tháng" width="280"> |
 
-### ⚙️ Cài đặt giao diện
-
-| **Giao diện sáng** | **Giao diện tối** |
-| :---: | :---: |
-| <img src="images/cai_dat_sang.png" alt="Cài đặt ngôn ngữ và giao diện sáng" width="280"> | <img src="images/cai_dat_toi.png" alt="Cài đặt ngôn ngữ và giao diện tối" width="280"> |
 
 ### 📂 Xuất báo cáo Excel
 
