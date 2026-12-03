@@ -33,13 +33,15 @@
 
 ## 📸 Screenshots
 
-Ảnh chụp trực tiếp từ ứng dụng trên máy ảo Android, sử dụng dữ liệu mẫu để minh họa. Một số ảnh được chụp trước khi bỏ tab **Cài đặt**; thanh điều hướng hiện tại gồm **Giao dịch**, **Thống kê** và **Thêm**.
+Ảnh chụp trực tiếp từ ứng dụng trên điện thoại Android thực tế. Thanh điều hướng gồm **Giao dịch**, **Thống kê** và **Thêm**.
+
+Tại thời điểm chụp, ngày và tháng đang chọn chưa có giao dịch, nên tổng thu chi bằng **0 đ** và màn hình thống kê hiển thị trạng thái trống. Các ảnh biểu mẫu được chụp trước khi nhập hoặc lưu giao dịch.
 
 ### 📋 Danh sách giao dịch
 
 | **Giao dịch theo ngày** | **Giao dịch theo tháng** |
 | :---: | :---: |
-| <img src="images/giao_dich_ngay.png" alt="Danh sách giao dịch và tổng thu chi theo ngày" width="280"> | <img src="images/giao_dich_thang.png" alt="Danh sách giao dịch và tổng thu chi theo tháng" width="280"> |
+| <img src="images/giao_dich_ngay.png" alt="Màn hình giao dịch theo ngày trên điện thoại khi chưa có giao dịch" width="280"> | <img src="images/giao_dich_thang.png" alt="Màn hình giao dịch theo tháng trên điện thoại với tổng thu chi bằng 0 đ" width="280"> |
 
 ### ✍️ Thêm giao dịch
 
@@ -49,17 +51,19 @@
 
 ### 📊 Thống kê thu chi
 
+Chọn **Ngày/Tháng** và **Thu nhập/Chi tiêu** để xem thống kê. Biểu đồ theo danh mục được hiển thị khi kỳ đã chọn có giao dịch phù hợp.
+
 | **Thống kê chi tiêu** | **Thống kê thu nhập** |
 | :---: | :---: |
-| <img src="images/thong_ke_chi.png" alt="Biểu đồ tỷ lệ chi tiêu theo danh mục trong tháng" width="280"> | <img src="images/thong_ke_thu.png" alt="Biểu đồ tỷ lệ thu nhập theo danh mục trong tháng" width="280"> |
+| <img src="images/thong_ke_chi.png" alt="Thống kê chi tiêu theo tháng trên điện thoại khi chưa có giao dịch" width="280"> | <img src="images/thong_ke_thu.png" alt="Thống kê thu nhập theo tháng trên điện thoại khi chưa có giao dịch" width="280"> |
 
 ### 📂 Xuất báo cáo Excel
 
-Chọn **Thêm → Xuất Excel** để lưu toàn bộ giao dịch vào file `Transactions.xlsx`.
+Chọn **Thêm → Xuất Excel**, chọn nơi lưu file `Transactions.xlsx`, sau đó nhấn **Lưu**. Menu **Thêm** hiện chỉ có chức năng xuất Excel.
 
-<p align="center">
-  <img src="images/xuat_excel.png" alt="Hộp thoại chọn nơi lưu file Transactions.xlsx" width="280">
-</p>
+| **Menu xuất Excel** | **Chọn nơi lưu file Excel** |
+| :---: | :---: |
+| <img src="images/menu_du_lieu.png" alt="Menu Thêm trên điện thoại chỉ có mục Xuất Excel" width="280"> | <img src="images/xuat_excel.png" alt="Hộp thoại Android chọn nơi lưu file Transactions.xlsx trên điện thoại" width="280"> |
 
 ---
 
