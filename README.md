@@ -1,4 +1,4 @@
-# 💰 Money Management App – Ứng dụng quản lý chi tiêu cá nhân
+# 💰 Spending Management App – Ứng dụng quản lý chi tiêu cá nhân
 
 Ứng dụng Android native hỗ trợ ghi chép thu nhập và chi tiêu hằng ngày, phân loại giao dịch theo danh mục và theo dõi thu chi bằng biểu đồ trực quan. Ứng dụng được phát triển bằng **Java và XML**, lưu dữ liệu cục bộ bằng **Room Database**.
 
